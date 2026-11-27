@@ -1,4 +1,19 @@
-laudo_diagnostico.txt
-*.txt
+# Credenciais e variáveis de ambiente
+.env
+
+# Arquivos gerados pelo Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# Laudos e logs locais de teste
+laudo_diagnostico.txt
+*.log
+
+# Arquivos temporários do sistema operacional
+.DS_Store
+Thumbs.db
